@@ -47,7 +47,7 @@ public class Producto{
      this.stock = stock;
    }
 
-   //@Override
+   @Override
    public String toString(){
 
         return "ID:" + id
